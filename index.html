@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101a16" />
+  <title>Touchline — Football Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Touchline home"><span class="brand-mark">T</span><span>touchline<span class="brand-dot">.</span></span></a>
+      <div class="club-card">
+        <div class="crest crest-drita" id="clubCrest">D</div>
+        <div class="club-copy"><span class="eyebrow">YOUR CLUB</span><strong id="clubNameSide">FC Drita</strong><small id="clubLeagueSide">Kosovo Superliga</small></div>
+        <button class="icon-btn change-club" id="changeClub" title="Change club">⌄</button>
+      </div>
+      <div class="nav-label">MANAGEMENT</div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="overview"><span class="nav-icon">◫</span> Overview</button>
+        <button class="nav-item" data-view="matches"><span class="nav-icon">◉</span> Matches <span class="nav-badge" id="matchBadge">1</span></button>
+        <button class="nav-item" data-view="squad"><span class="nav-icon">♙</span> Squad</button>
+        <button class="nav-item" data-view="competitions"><span class="nav-icon">♧</span> Competitions</button>
+        <button class="nav-item" data-view="world"><span class="nav-icon">◎</span> World football</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="season-mini"><span class="season-ball">◉</span><div><strong>Season 2025 / 26</strong><small>Week <span id="weekMini">1</span> of 36</small></div><span class="live-dot"></span></div>
+        <div class="sidebar-footer"><span class="avatar">AM</span><div><strong>Alex Morgan</strong><small>Head Coach</small></div><button class="icon-btn">•••</button></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Toggle menu">☰</button>
+        <div class="breadcrumb"><span>Season 2025 / 26</span><span class="crumb-divider">/</span><strong id="pageTitle">Overview</strong></div>
+        <div class="top-actions"><span class="weather"><span>☀</span> 18° Prishtina</span><span class="top-divider"></span><button class="icon-btn notification" aria-label="Notifications">♧<i></i></button><span class="avatar top-avatar">AM</span></div>
+      </header>
+      <div class="page-wrap">
+        <section class="welcome-row"><div><div class="date-line"><span class="date-dot"></span><span id="todayLabel">MONDAY, JULY 14, 2025</span></div><h1 id="welcomeTitle">Good morning, Alex <span>👋</span></h1><p class="welcome-sub" id="welcomeSub">The season starts here. Make every moment count.</p></div><button class="primary-btn" id="nextMatchBtn"><span>▶</span> <span id="nextMatchText">Prepare for match</span><b>→</b></button></section>
+
+        <section class="hero-match panel" id="heroMatch">
+          <div class="hero-top"><div class="competition-label"><span class="comp-icon">✦</span><div><strong id="heroCompetition">KOSOVO SUPERLIGA</strong><small>Matchday <span id="heroMatchday">1</span> · League phase</small></div></div><div class="kickoff-pill"><span class="pulse"></span> NEXT MATCH <b id="heroKickoff">SAT, 19 JUL · 19:00</b></div></div>
+          <div class="hero-main">
+            <div class="team-side home"><div class="team-crest big-crest" id="heroHomeCrest">D</div><div><span class="team-tag">HOME</span><h2 id="heroHome">FC Drita</h2><small>Gjilan, Kosovo</small></div></div>
+            <div class="match-center"><div class="versus">VS</div><div class="match-time">19:00</div><div class="match-stadium">Fadil Vokrri Stadium</div></div>
+            <div class="team-side away"><div><span class="team-tag">AWAY</span><h2 id="heroAway">FC Ballkani</h2><small>Suva Reka, Kosovo</small></div><div class="team-crest big-crest crest-red" id="heroAwayCrest">B</div></div>
+          </div>
+          <div class="hero-bottom"><div class="match-detail"><span class="detail-icon">♧</span><span>League match</span><span class="detail-sep">·</span><span>Round <b id="heroRound">1 of 36</b></span></div><button class="text-btn" id="viewMatchBtn">Match preview <span>↗</span></button></div>
+          <div class="hero-glow"></div>
+        </section>
+
+        <div class="section-heading"><div><h2>Your season</h2><p>A quick look at how things are shaping up.</p></div><button class="subtle-btn" data-go="competitions">Full table <span>↗</span></button></div>
+        <section class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>LEAGUE POSITION</span><span class="stat-icon green">↗</span></div><div class="stat-value"><strong id="statPosition">1<sup>st</sup></strong><span class="trend up">↑ 2</span></div><div class="stat-foot"><span class="mini-bars" id="positionBars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>of 10 clubs</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>POINTS</span><span class="stat-icon blue">✦</span></div><div class="stat-value"><strong id="statPoints">0</strong><span class="stat-caption">this season</span></div><div class="stat-foot"><span class="stat-note"><b id="statPlayed">0</b> played</span><span class="stat-note"><b id="statForm">— — —</b> form</span></div></article>
+          <article class="stat-card"><div class="stat-top"><span>GOAL DIFFERENCE</span><span class="stat-icon gold">⚽</span></div><div class="stat-value"><strong id="statGoalDiff">+0</strong><span class="stat-caption">all competitions</span></div><div class="stat-foot"><span class="stat-note"><b id="statFor">0</b> scored</span><span class="stat-note"><b id="statAgainst">0</b> conceded</span></div></article>
+          <article class="stat-card morale-card"><div class="stat-top"><span>SQUAD MORALE</span><span class="stat-icon coral">♡</span></div><div class="stat-value"><strong id="statMorale">Very good</strong></div><div class="morale-track"><span id="moraleFill"></span></div><div class="stat-foot"><span class="stat-note" id="moraleNote">The squad is in good spirits</span><span class="morale-score" id="moraleScore">82%</span></div></article>
+        </section>
+
+        <div class="dashboard-grid">
+          <section class="panel fixtures-panel"><div class="panel-heading"><div><h3>Upcoming fixtures</h3><p>Your next challenges</p></div><button class="icon-btn" data-go="matches">↗</button></div><div class="fixture-list" id="fixtureList"></div><button class="panel-link" data-go="matches">View all fixtures <span>→</span></button></section>
+          <section class="panel table-panel"><div class="panel-heading"><div><h3>League table</h3><p id="tableLeagueName">Kosovo Superliga · 2025 / 26</p></div><button class="icon-btn" data-go="competitions">↗</button></div><div class="table-scroll"><table><thead><tr><th>#</th><th>CLUB</th><th>P</th><th>GD</th><th>PTS</th></tr></thead><tbody id="tableBody"></tbody></table></div><div class="table-legend"><span><i class="legend-dot champions"></i>Champions League</span><span><i class="legend-dot europe"></i>Europe</span><span><i class="legend-dot relegation"></i>Relegation</span></div><button class="panel-link" data-go="competitions">Full standings <span>→</span></button></section>
+        </div>
+        <footer class="page-footer"><span>TOUCHLINE <b>·</b> YOUR CLUB. YOUR STORY.</span><span>© 2025 TOUCHLINE FOOTBALL</span></footer>
+      </div>
+    </main>
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <div class="modal-backdrop" id="matchModal" aria-hidden="true"><section class="modal match-modal"><button class="modal-close" data-close>×</button><div class="modal-kicker">MATCH DAY · KOSOVO SUPERLIGA</div><h2 id="modalTitle">Ready for the first whistle?</h2><p id="modalIntro">Set your approach, then take your team onto the pitch.</p><div class="tactics-row"><label for="tacticSelect">MATCH APPROACH</label><select id="tacticSelect"><option value="balanced">Balanced · keep it flexible</option><option value="attacking">Attacking · push for goals</option><option value="defensive">Defensive · stay compact</option><option value="pressing">High press · win it back</option></select></div><div class="match-preview"><div class="preview-team"><span class="team-crest" id="previewHome">D</span><strong id="previewHomeName">FC Drita</strong></div><span class="preview-vs">VS</span><div class="preview-team"><span class="team-crest crest-red" id="previewAway">B</span><strong id="previewAwayName">FC Ballkani</strong></div></div><button class="primary-btn modal-play" id="playMatchBtn">Kick off match <span>→</span></button><div class="modal-hint">Match outcomes are shaped by your tactics, squad strength and a little football magic.</div></section></div>
+  <div class="modal-backdrop" id="resultModal" aria-hidden="true"><section class="modal result-modal"><button class="modal-close" data-close>×</button><div class="result-kicker">FULL TIME · <span id="resultCompetition">KOSOVO SUPERLIGA</span></div><div class="result-score"><div class="result-team"><span class="team-crest" id="resultHomeCrest">D</span><strong id="resultHomeName">FC Drita</strong></div><div class="scoreline"><strong id="resultHomeScore">0</strong><span>–</span><strong id="resultAwayScore">0</strong></div><div class="result-team"><span class="team-crest crest-red" id="resultAwayCrest">B</span><strong id="resultAwayName">FC Ballkani</strong></div></div><div class="result-summary" id="resultSummary">A hard-fought match.</div><div class="result-events" id="resultEvents"></div><button class="primary-btn modal-play" id="continueBtn">Continue season <span>→</span></button></section></div>
+  <div class="modal-backdrop" id="clubModal" aria-hidden="true"><section class="modal club-modal"><button class="modal-close" data-close>×</button><div class="modal-kicker">START YOUR JOURNEY</div><h2>Choose your club</h2><p>Pick a team to lead in the 2025 / 26 season. Every club has its own challenge.</p><div class="club-select-list" id="clubList"></div></section></div>
+  <div class="modal-backdrop" id="competitionsModal" aria-hidden="true"><section class="modal catalog-modal"><button class="modal-close" data-close>×</button><div class="modal-kicker">THE GLOBAL GAME</div><h2>Competitions</h2><p>Follow the trophies that shape football around the world.</p><div class="catalog-list" id="competitionList"></div></section></div>
+  <div class="modal-backdrop" id="worldModal" aria-hidden="true"><section class="modal catalog-modal"><button class="modal-close" data-close>×</button><div class="modal-kicker">A WORLD OF FOOTBALL</div><h2>Explore leagues</h2><p>Choose a club and begin a new career in one of the featured leagues.</p><div class="world-extra" id="worldExtra"></div><div class="club-select-list" id="worldClubList"></div></section></div>
+  <script src="app.js"></script>
+</body>
+</html>
